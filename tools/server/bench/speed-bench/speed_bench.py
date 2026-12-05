@@ -375,7 +375,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--category", default="all", help="Category to run within the selected bench; use all for no category filter")
     parser.add_argument("--osl", type=int, default=4096, help="Output sequence length, mapped to max_tokens")
     parser.add_argument("--extra-inputs", default='{"temperature":0}', help="Extra request fields as a JSON object")
-    parser.add_argument("--concurrency", type=int, default=1, help="Concurrent client requests; usually match llama-server --np")
+    parser.add_argument("--concurrency", type=int, default=1, help="Concurrent client requests; usually match llama-server -np")
     parser.add_argument("--limit", type=int, default=None, help="Optional sample limit per category for smoke tests")
     parser.add_argument("--timeout", type=float, default=600, help="Per-request timeout in seconds")
     parser.add_argument("--output", default=None, help="Optional path to save raw results JSON")
