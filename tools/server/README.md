@@ -2128,7 +2128,7 @@ models_directory
 You may also specify default arguments that will be passed to every model instance:
 
 ```sh
-llama-server -ctx 8192 -n 1024 -np 2
+llama-server -c 8192 -n 1024 -np 2
 ```
 
 Note: model instances inherit both command line arguments and environment variables from the router server.
@@ -2267,7 +2267,7 @@ Listing all models in cache. The model metadata will also include a field to ind
     "path": "/Users/REDACTED/Library/Caches/llama.cpp/ggml-org_gemma-3-4b-it-GGUF_gemma-3-4b-it-Q4_K_M.gguf",
     "status": {
       "value": "loaded",
-      "args": ["llama-server", "-ctx", "4096"]
+      "args": ["llama-server", "-c", "4096"]
     },
     "architecture": {
       "input_modalities": [
@@ -2331,14 +2331,14 @@ The `status` object can be:
 ```json
 "status": {
   "value": "loading",
-  "args": ["llama-server", "-ctx", "4096"]
+  "args": ["llama-server", "-c", "4096"]
 }
 ```
 
 ```json
 "status": {
   "value": "unloaded",
-  "args": ["llama-server", "-ctx", "4096"],
+  "args": ["llama-server", "-c", "4096"],
   "failed": true,
   "exit_code": 1
 }
@@ -2347,14 +2347,14 @@ The `status` object can be:
 ```json
 "status": {
   "value": "loaded",
-  "args": ["llama-server", "-ctx", "4096"]
+  "args": ["llama-server", "-c", "4096"]
 }
 ```
 
 ```json
 "status": {
   "value": "sleeping",
-  "args": ["llama-server", "-ctx", "4096"]
+  "args": ["llama-server", "-c", "4096"]
 }
 ```
 
