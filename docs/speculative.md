@@ -311,7 +311,7 @@ Use exactly one of these options:
                                         minimum number of draft tokens to use for speculative decoding (default: 0)
                                         (env: LLAMA_ARG_SPEC_DRAFT_N_MIN)
 --spec-draft-n-ubatch                   N
-                                        physical maximum batch size of the draft context, use a smaller value to spare VRAM (default: 0 - same as --n-ubatch)
+                                        physical maximum batch size of the draft context, use a smaller value to spare VRAM (default: 0 - same as --ubatch-size)
                                         (env: LLAMA_ARG_SPEC_DRAFT_N_UBATCH)
 --spec-draft-p-split, --draft-p-split   P
                                         speculative decoding split probability (default: 0.10)
